@@ -1,0 +1,6 @@
+{
+  "name": "Mini Cloths",
+  "description": "A luxury ethnic and fusion clothing storefront with an elegant shopping cart, interactive size selectors, custom filter systems, and a complete vendor panel to manage products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
